@@ -50,7 +50,7 @@ In the text you will get a reference to the bibliography entry and to the refere
 ### Single page
 
 **Input:**
-```
+```latex
 \cite[1]{test}
 ```
 
@@ -61,7 +61,7 @@ WIP
 ### Two pages
 
 **Input:**
-```
+```latex
 \cite[1\psq]{test}
 ```
 
@@ -72,7 +72,7 @@ WIP
 ### Three pages
 
 **Input:**
-```
+```latex
 \cite[1\psqq]{test}
 ```
 
@@ -83,7 +83,7 @@ WIP
 ### Four and more pages
 
 **Input:**
-```
+```latex
 \cite[1-4]{test}
 ```
 
