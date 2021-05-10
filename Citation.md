@@ -1,4 +1,4 @@
-### Create a bibliography
+## Create a bibliography
 To quote in LaTeX you have to create a bibliography file. In the template it can be found in the folder 'Directorys' and here you can add literature. An entry needs to have the following format:
 ```latex
 @book{key,
@@ -13,7 +13,7 @@ To quote in LaTeX you have to create a bibliography file. In the template it can
 To make this process easier, you can use other tools like 'Citavi' to create this file for you, and keep your bibliography up to date.
 
 **WIP - How to use Citavi with LaTeX**
-### Cite media
+## Cite media
 
 **Input:**
 ```latex
@@ -36,9 +36,57 @@ In the bibliography you will get an entry for your media.
 
 ![image](https://user-images.githubusercontent.com/47224024/98483425-74d30000-2208-11eb-8372-0dad34fe5f43.png)
 
-### Change the citation style
+## Change the citation style
 
 In the '[Cite entrys](#cite-entrys)' section, the citation style 'numeric-comp' was used, but you can change this to whatever you like. To find a list of possible citation styles go [here](https://www.overleaf.com/learn/latex/Biblatex_bibliography_styles).
 
 To change the citation style in the template open the file 'Vorlage.tex' and search for the line `\usepackage[style=...]{biblatex}` in the 'Standard Packages' section. To change the citation style use a possible entry and add it after the '='.
 > Example: `\usepackage[style=numeric-comp]{biblatex}`.
+
+## Reference page(s)
+
+In the text you will get a reference to the bibliography entry and to the referenced page.
+
+### Single page
+
+**Input:**
+```
+\cite[1]{test}
+```
+
+**Output:**
+
+WIP
+
+### Two pages
+
+**Input:**
+```
+\cite[1\psq]{test}
+```
+
+**Output:**
+
+WIP
+
+### Three pages
+
+**Input:**
+```
+\cite[1\psqq]{test}
+```
+
+**Output:**
+
+WIP
+
+### Four and more pages
+
+**Input:**
+```
+\cite[1-4]{test}
+```
+
+**Output:**
+
+WIP
