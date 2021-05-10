@@ -1,5 +1,3 @@
-### Figure
----
 **Input:**
 ```latex
 \begin{figure}[H]                               %H to display it exactly where its in the code
