@@ -15,3 +15,4 @@
     - [Reference pages](https://github.com/programonaut/latex-template/wiki/Citation#reference-pages)
   - [Special characters](https://github.com/programonaut/latex-template/wiki/Special-characters)
     - [Quotation marks](https://github.com/programonaut/latex-template/wiki/Special-characters#quotation-marks)
+    - [Trademark](https://github.com/programonaut/latex-template/wiki/Special-characters#trademark)
