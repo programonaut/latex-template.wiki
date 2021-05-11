@@ -58,4 +58,44 @@ WIP
 
 ## Highlighting
 
-WIP
+### Highlighting settings can be edited in `config/packages.tex`
+
+Parameter       | usage
+---             | ---
+`language`      | Enables code highlighting for this particular programming language (e.g. `C++`, `Python`, etc)
+`morekeywords`  | Add aditional keywords for highlighting
+`captionpos`    | Position of the caption (`t` = caption is displayed on top, `b` = caption is displayed on bottom)
+`breaklines`    | Automatic line-breaking (`true`/`false`)
+
+### Example
+
+```latex
+\definecolor{comment}{HTML}{0A943F}
+\definecolor{linenumber}{HTML}{424445}
+\definecolor{keyword}{HTML}{184FDB}
+\definecolor{background}{HTML}{F2F2F2}
+\definecolor{string}{HTML}{DB9418}
+
+\lstdefinestyle{code}{
+    backgroundcolor=\color{background},   
+    commentstyle=\color{comment},
+    keywordstyle=\color{keyword},
+    numberstyle=\tiny\color{linenumber},
+    stringstyle=\color{string},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2,
+    morekeywords={
+    	var
+    }
+}
+
+```
