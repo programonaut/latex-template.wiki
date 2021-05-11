@@ -51,7 +51,7 @@ In the text you will get a reference to the bibliography entry and to the refere
 
 **Input:**
 ```latex
-\cite[1]{test}
+\cite[1]{doku}
 ```
 
 **Output:**
@@ -62,7 +62,7 @@ WIP
 
 **Input:**
 ```latex
-\cite[1\psq]{test}
+\cite[1\psq]{doku}
 ```
 
 **Output:**
@@ -73,7 +73,7 @@ WIP
 
 **Input:**
 ```latex
-\cite[1\psqq]{test}
+\cite[1\psqq]{doku}
 ```
 
 **Output:**
@@ -84,7 +84,7 @@ WIP
 
 **Input:**
 ```latex
-\cite[1-4]{test}
+\cite[1-4]{doku}
 ```
 
 **Output:**
