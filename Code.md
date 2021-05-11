@@ -58,12 +58,14 @@ WIP
 
 ## Highlighting
 
-### Highlighting settings can be edited in `config/packages.tex`
+Highlighting settings can be edited in `config/packages.tex`
+
+### Parameters
 
 Parameter       | usage
 ---             | ---
 `language`      | Enables code highlighting for this particular programming language (e.g. `C++`, `Python`, etc)
-`morekeywords`  | Add aditional keywords for highlighting
+`morekeywords`  | Add aditional keywords for highlighting (seperated by `,`)
 `captionpos`    | Position of the caption (`t` = caption is displayed on top, `b` = caption is displayed on bottom)
 `breaklines`    | Automatic line-breaking (`true`/`false`)
 
