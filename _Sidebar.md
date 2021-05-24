@@ -22,3 +22,4 @@ LaTeX Introduction
   - [Trademark](https://github.com/programonaut/latex-template/wiki/Special-characters#trademark)
 - [Page layout](https://github.com/programonaut/latex-template/wiki/Page-layout)
   - [Header & footer](https://github.com/programonaut/latex-template/wiki/Page-layout#header-and-footer)
+- [Hyphenation](https://github.com/programonaut/latex-template/wiki/Hyphenation)
