@@ -13,6 +13,7 @@ LaTeX Introduction
   - [Unordered](https://github.com/programonaut/latex-template/wiki/Enumerations#unordered)
 - [Citation](https://github.com/programonaut/latex-template/wiki/Citation)
   - [Create a bibliography](https://github.com/programonaut/latex-template/wiki/Citation#create-a-bibliography)
+  - [Add note in bibliography](https://github.com/programonaut/latex-template/wiki/Citation#add-notecomment-in-bibliography)
   - [Cite media](https://github.com/programonaut/latex-template/wiki/Citation#cite-media)
   - [Change citation style](https://github.com/programonaut/latex-template/wiki/Citation#change-the-citation-style)
   - [Reference pages](https://github.com/programonaut/latex-template/wiki/Citation#reference-pages)
