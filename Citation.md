@@ -12,6 +12,25 @@ To quote in LaTeX you have to create a bibliography file. In the template it can
 ```
 To make this process easier, you can use other tools like 'Citavi' to create this file for you, and keep your bibliography up to date.
 
+### Add note/comment in bibliography
+
+```latex
+@book{key,
+ author = {author},
+ year = {year},
+ title = {title},
+ note = {note after title}
+ addendum = {note at the ent of the entry}
+ .
+ .
+ .
+}
+```
+Field       | effect
+---         | ---
+note        | note/comment is printed behind the title in the bibliography entry
+addendum    | note/comment is printed at the very end of the bibliography entry
+
 **WIP - How to use Citavi with LaTeX**
 ## Cite media
 
