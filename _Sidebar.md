@@ -24,3 +24,6 @@ LaTeX Introduction
 - [Page layout](https://github.com/programonaut/latex-template/wiki/Page-layout)
   - [Header & footer](https://github.com/programonaut/latex-template/wiki/Page-layout#header-and-footer)
 - [Hyphenation](https://github.com/programonaut/latex-template/wiki/Hyphenation)
+
+Other tools
+- [Citavi](https://github.com/programonaut/latex-template/wiki/Citavi)
